@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>NIKE STORE</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">NIKE STORE</div>
+
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>Masculino</li>
+                <li>Feminino</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Área do fundo -->
+        <div class="techcircle">
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+</div>
+
+        <!-- Lista de produtos -->
+        <div class="list">
+
+            <!-- ITEM 1 -->
+            <div class="item active">
+                <div class="product-img">
+                    <img src="./1.png" alt="Air Force">
+                </div>
+
+                <div class="content">
+                    <p class="product-tag">Novo Lançamento</p>
+                    <p class="product-name">Air Force</p>
+
+                    <p class="product-description">
+                        Confortável, durável e atemporal: não é à toa que ele é o número 1.
+                        A construção clássica dos anos 80 combina com detalhes arrojados para um
+                        estilo que acompanha você na quadra ou em qualquer lugar.
+                    </p>
+
+                    <button class="btn">Saiba Mais</button>
+                </div>
+            </div>
+
+            <!-- ITEM 2 -->
+            <div class="item">
+                <div class="product-img">
+                    <img src="./2.png" alt="Dunk">
+                </div>
+
+                <div class="content">
+                    <p class="product-tag">O tênis OG do basquete universitário retorna</p>
+                    <p class="product-name">Dunk</p>
+
+                    <p class="product-description">
+                        Originalmente criado para as quadras, o Dunk mais tarde foi para as ruas —
+                        e como se costuma dizer, o resto é história. Mais de 35 anos após sua estreia,
+                        a silhueta ainda oferece um estilo ousado e desafiador.
+                    </p>
+
+                    <button class="btn">Saiba Mais</button>
+                </div>
+            </div>
+
+            <!-- ITEM 3 -->
+            <div class="item">
+                <div class="product-img">
+                    <img src="./3.png" alt="Air Max"> <!-- Ajustei extensão .png -->
+                </div>
+
+                <div class="content">
+                    <p class="product-tag">Diga olá para a próxima geração da tecnologia Air</p>
+                    <p class="product-name">Air Max</p>
+
+                    <p class="product-description">
+                        O Air Max Dn apresenta nosso sistema Dynamic Air com tubos de dupla pressão,
+                        criando uma sensação reativa a cada passo. Um design futurista confortável
+                        o suficiente para ser usado do dia à noite.
+                    </p>
+
+                    <button class="btn">Saiba Mais</button>
+                </div>
+            </div>
+
+        </div> <!-- Fim da lista -->
+
+        <!-- Botões (setas) -->
+        <div class="arrows">
+            <button class="arrow-btn" id="prev">
+                ◀
+            </button>
+
+            <button class="arrow-btn" id="next">
+                ▶
+            </button>
+        </div>
+
+        <!-- Indicadores -->
+        <div class="indicators">
+            <div class="numbers">01</div>
+
+            <div class="dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+<script src="./scripts.js"></script>
+</html>
